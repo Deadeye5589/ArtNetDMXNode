@@ -12,10 +12,12 @@ ESP32-based Art-Net / DMX node.
 
 ## LEDs
 
-- **Art-Net → DMX:** Fast blink for valid Art-Net; slow blink for packet errors; off when idle or unused.
-- **DMX input:** Fast blink for valid DMX; slow blink for errors; off when idle or unused.
-- **Wi-Fi:** Solid when connected; slow blink in access-point mode; fast blink while connecting.
-- **Direction:** Slow blink for Art-Net → DMX; fast blink for DMX → Art-Net; solid for bidirectional mode.
+| LED | Function |
+| --- | --- |
+| Art-Net → DMX | Fast blink for valid Art-Net; slow blink for packet errors; off when idle or unused. |
+| DMX input | Fast blink for valid DMX; slow blink for errors; off when idle or unused. |
+| Wi-Fi | Solid when connected; slow blink in access-point mode; fast blink while connecting. |
+| Direction | Slow blink for Art-Net → DMX; fast blink for DMX → Art-Net; solid for bidirectional mode. |
 
 ## Buttons
 
